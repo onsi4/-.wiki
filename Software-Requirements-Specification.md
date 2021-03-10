@@ -1,28 +1,3 @@
-Software Requirements Specification
-
-For
-
-Game “Tic tac toe”
-
-Version 1.0 approved
-
-Prepared by Daniil Krivorot
-
-DonNTU
-
-10/03/2021
-
-
-
-Revision History
-Name	Date	Reason For Changes	Version
-Daniil Krivorot	10/03/2021	Initial version	0.1
-Daniil Krivorot	10/03/2021	Add requirements	0.2
-Daniil Krivorot	10/03/2021	Add references	0.3
-Daniil Krivorot	10/03/2021	Add NFR	1.0
-			
-
-
 Table of Contents
 1. Introduction	1
 1.1	Purpose	1
