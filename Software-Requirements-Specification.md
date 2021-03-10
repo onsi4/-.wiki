@@ -1,46 +1,17 @@
-Table of Contents
-1. Introduction	1
-1.1	Purpose	1
-1.2	Document Conventions	1
-1.3	Project Scope	1
-1.4	References	1
-2.	Overall Description	1
-2.1	Product Perspective	1
-2.2	Product Features	1
-2.3	User Classes and Characteristics	1
-2.4	Operating Environment	2
-2.5	Design and Implementation Constraints	2
-2.6	User Documentation	2
-2.7	Dependencies	2
-3.	System Features (FR)	2
-3.1	System Feature «Structure»	2
-3.1.1	Description and Priority	2
-3.2	System Feature «Interface»	2
-4.	External Interface Requirements (NFR)	3
-4.1	User Interfaces	3
-4.2	Hardware Interfaces	5
-4.3	Software Interfaces	6
-5.	Other Nonfunctional Requirements (NFR)	6
-5.1	Performance Requirements	6
-5.2	Security Requirements	6
-
-
-
-
-⦁	1. Introduction
-⦁	Purpose 
+	# Introduction
+	## Purpose 
 Данный документ описывает спецификацию программного продукта «Крестики нолики». Спецификация распространяется на весь программный продукт.
 
 
-⦁	Document Conventions
+	# Document Conventions
 Далее по тексту полужирным курсивом будут выделены термины, определение, которых дано в Глоссарии (Appendix A). 
 
-⦁	Project Scope
+	# Project Scope
 Продукт разрабатывается с целью  развлечения пользователей. Программный продукт является компьютерной версией классической игры”Крестики нолики”.
-⦁	References
+	# References
 https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%BD%D0%BE%D0%BB%D0%B8%D0%BA%D0%B8
-⦁	Overall Description
-⦁	Product Perspective
+	## Overall Description
+	Product Perspective
 Программный продукт «Крестики нолики» является полностью самостоятельной разработкой компании. Ранее продукт не разрабатывался. Представляет собой независимый, самодостаточный  программный продукт.  
 ⦁	Product Features
 Приложение должно давать возможность играть в игру ”крестики нолики” на ЭВМ. У программы будет понятный дружественный GUI. Приложение будет в виде одного файла и не потребует инсталяции или перекомпиляции.
